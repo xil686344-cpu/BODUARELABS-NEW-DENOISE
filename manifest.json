@@ -1,0 +1,15 @@
+{
+  "name": "★ Denoise",
+  "short_name": "Denoise",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#334155",
+  "theme_color": "#334155",
+  "icons": [
+   {
+    "src": "icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml"
+   }
+  ]
+}
