@@ -4,6 +4,8 @@
 
 ![Denoise: audio rumoroso dentro, WAV pulito fuori](docs/screenshot-denoise-it.png)
 
+![Demo Denoise: importa, taglia-bassi e ronzio, confronta, esporta — passo passo](docs/demo-denoise-it.gif)
+
 Web app, il tuo **banco di pulizia audio locale**: importa un audio, scegli un preset (voce pulita, esterni, ronzio), confronta A/B, regola taglia-bassi/alti, ronzio e volume, esporta un WAV pulito. Tutto gira sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
