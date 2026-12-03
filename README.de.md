@@ -4,6 +4,8 @@
 
 ![Denoise: verrauschtes Audio rein, sauberes WAV raus](docs/screenshot-denoise-de.png)
 
+![Denoise-Demo: importieren, Tiefen-Cut und Brummen, vergleichen, exportieren — Schritt für Schritt](docs/demo-denoise-de.gif)
+
 Web-App, deine **lokale Audio-Reinigungsbank**: Audio importieren, Preset wählen (saubere Stimme, draußen, Netzbrummen), A/B vergleichen, Cuts, Brummen und Lautstärke regeln, als sauberes WAV exportieren. Alles läuft auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
