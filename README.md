@@ -4,6 +4,8 @@
 
 ![Denoise: noisy audio in, clean WAV out](docs/screenshot-denoise-en.png)
 
+![Denoise demo: import, low cut and hum, compare, export — step by step](docs/demo-denoise-en.gif)
+
 Web app, your **local audio cleanup bench**: import any audio, pick a preset (clean voice, outdoors, mains hum), A/B the result, tune low/high cuts, hum removal and volume, export a clean WAV. All processing runs on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
