@@ -4,6 +4,8 @@
 
 ![Denoise: audio ruidoso dentro, WAV limpio fuera](docs/screenshot-denoise-es.png)
 
+![Demo Denoise: importa, graves y zumbido, compara, exporta — paso a paso](docs/demo-denoise-es.gif)
+
 Web app, tu **banco de limpieza de audio local**: importa un audio, elige un preset (voz limpia, exteriores, zumbido), compara A/B, ajusta cortes, zumbido y volumen, exporta un WAV limpio. Todo corre en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
