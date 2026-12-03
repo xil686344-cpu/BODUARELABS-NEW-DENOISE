@@ -4,6 +4,8 @@
 
 ![Denoise : audio bruyant dedans, WAV net dehors](docs/screenshot-denoise-fr.png)
 
+![Démo Denoise : importez, coupe-bas et 50 Hz, comparez, exportez — pas à pas](docs/demo-denoise-fr.gif)
+
 Web app, votre **établi de nettoyage audio local** : importez un audio, choisissez un preset (voix nette, extérieurs, ronflette), comparez A/B, réglez coupes, ronflette et volume, exportez un WAV net. Tout tourne sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
